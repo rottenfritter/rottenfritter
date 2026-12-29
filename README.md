@@ -3,7 +3,7 @@
 $\color{#a24138}{\textsf{tba}}$
 <a href=""></a> --!>
 
-
+<h1>they fucking suspended my account for some reason??? if we were friends on pt feel free to add me on discord: "sisyphaen."</h1>
 <table border="0" align="left">
 <th>
     <img src="https://file.garden/ZRbRxMpOlUzNliM1/ZOMBIEDIV2.png" width="400">
